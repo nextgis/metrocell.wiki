@@ -18,7 +18,7 @@ Logger is started before and finished after any marks are captured.
 
 ![](http://m-d.me/img/ss/20141121-535-29kb.jpg)
 
-Three marks are captured for the start station (2,3,4), three marks for the destination (1,2,3) and 4 for intermediate.
+Two marks are captured for the start station (3,4), two marks for the destination (1,2) and four marks for intermediate stations (1,2,3,4).
 
 ###At the start station
 
