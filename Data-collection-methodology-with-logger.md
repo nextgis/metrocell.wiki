@@ -22,13 +22,15 @@ Two marks are captured for the start station (3,4), two marks for the destinatio
 
 ###At the start station
 
-1. Wait for the train at the center of the station.
+1. Open session, start logger
 
-2. Enter the train, start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
+2. Wait for the train at the center of the station.
 
-3. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
+3. Enter the train, start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
 
-4. Go to next section
+4. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
+
+5. Go to next section
 
 ###At the intermediate stations
 
@@ -52,8 +54,10 @@ Two marks are captured for the start station (3,4), two marks for the destinatio
 
 4. Exit the train
 
+5. Stop logger, close session.
+
 ##Notes
 
 * Don't turn off the logger until you are at your destination station
-* Logger should be started before the first mark
-* Logger should be stopped after the last mark
+* Session should be opened and logger should be started before the first mark
+* Logger should be stopped after the last mark and session should be closed
