@@ -1,6 +1,6 @@
 ##Preparation
 
-1. Download and install latest APK (currently [1.2.3](https://www.dropbox.com/sh/dey38sc1yr71e2l/AAA3AYdHWNw3CIiLlN5-CyKHa/NextGIS-Logger-1.2.3.apk?dl=0))
+1. Download and install latest APK from [market](https://play.google.com/store/apps/details?id=com.nextgis.logger) or [direct](http://nextgis.ru/programs/nextgislogger.apk)
 
 2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), [spb](https://gist.github.com/simgislab/a4be32313d62ec7e4dc9), ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e).
 
