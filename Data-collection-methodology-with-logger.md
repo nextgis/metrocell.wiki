@@ -2,11 +2,13 @@
 
 1. Download and install latest APK from [market](https://play.google.com/store/apps/details?id=com.nextgis.logger) or [direct](http://nextgis.ru/programs/nextgislogger.apk)
 
-2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), [spb](https://gist.github.com/simgislab/a4be32313d62ec7e4dc9), ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e). Use id_station, not id_node!
+2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), [spb](https://gist.github.com/simgislab/a4be32313d62ec7e4dc9), ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e) to create it. Use id_station, not id_node!
 
-3. If it is enabled, turn off "Use linear accelerometer" in Settings.
+3. Go to NextGIS Logger settings and point to this file under Settings/Categories
 
-4. If you have leftover logs from previous sessions (4 files), remove them.
+4. If it is enabled, turn off "Use linear accelerometer" in Settings.
+
+5. If you have leftover logs from previous sessions (4 files), remove them.
 
 ##Logging
 
