@@ -1,3 +1,5 @@
+**Send your questions here: sim@gis-lab.info**
+
 ##Preparation
 
 1. Download and install latest APK from [market](https://play.google.com/store/apps/details?id=com.nextgis.logger) or [direct](http://nextgis.ru/programs/nextgislogger.apk)
