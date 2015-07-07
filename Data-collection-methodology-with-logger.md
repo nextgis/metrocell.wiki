@@ -10,7 +10,9 @@
 
 4. If it is enabled, turn off "Use linear accelerometer" in Settings.
 
-5. If you have leftover logs from previous sessions (4 files), remove them.
+5. Enter your identification string (may be a name, or nickname, or initials).
+
+6. If you have leftover logs from previous sessions (4 files), remove them.
 
 ##Logging
 
