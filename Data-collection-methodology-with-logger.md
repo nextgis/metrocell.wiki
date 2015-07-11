@@ -1,5 +1,7 @@
 **Send your questions here: sim@gis-lab.info**
 
+After data collection you need to send data to the address above. This can be done on Manage sessions screen.
+
 ##Preparation
 
 1. Download and install latest APK from [market](https://play.google.com/store/apps/details?id=com.nextgis.logger) or [direct](http://nextgis.ru/programs/nextgislogger.apk)
@@ -64,6 +66,7 @@ Two marks are captured for the start station (3,4), two marks for the destinatio
 
 ##Notes
 
+* Don't forget to send results to a coordinator
 * Don't turn off the logger until you are at your destination station
 * Session should be opened and logger should be started before the first mark
 * Logger should be stopped after the last mark and session should be closed
