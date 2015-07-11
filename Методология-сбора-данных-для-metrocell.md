@@ -1,5 +1,7 @@
 **Если есть вопросы посылайте их сюда: sim@gis-lab.info**
 
+После сбора данных - зайдите в управление сессиями и отправьте результаты например почтой на адрес выше.
+
 ##Подготовка
 
 1. Скайчайте и установите NextGIS Logger из [маркета](https://play.google.com/store/apps/details?id=com.nextgis.logger) или [файла APK](http://nextgis.ru/programs/nextgislogger.apk). Желательно вкратце ознакомиться с [описанием](http://gis-lab.info/qa/nextgis-logger.html) того, как он работает.
